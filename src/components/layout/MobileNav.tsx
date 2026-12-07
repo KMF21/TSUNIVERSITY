@@ -6,6 +6,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { Menu, X, ChevronDown, Search } from 'lucide-react'
 import { fadeIn, slideInRight, staggerContainer, fadeInUp, tapScale } from '@/lib/motion-variants'
 import { NAV_LINKS } from '@/lib/nav-links'
+import { isExternalHref } from '@/lib/site'
 
 export function MobileNav() {
   const [open, setOpen] = useState(false)
@@ -117,6 +118,7 @@ export function MobileNav() {
                               <Link
                                 key={child.href}
                                 href={child.href}
+                                {...(isExternalHref(child.href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                                 onClick={() => setOpen(false)}
                                 className="block rounded-lg px-3 py-2.5 text-base text-white/75 transition hover:bg-white/10 hover:text-white"
                               >

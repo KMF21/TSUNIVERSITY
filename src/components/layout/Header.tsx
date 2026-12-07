@@ -8,6 +8,7 @@ import { TopBar } from './TopBar'
 import { MobileNav } from './MobileNav'
 import { Container } from '../ui/Container'
 import { NAV_LINKS } from '@/lib/nav-links'
+import { isExternalHref } from '@/lib/site'
 import { slideInDown, tapScale } from '@/lib/motion-variants'
 
 export function Header() {
@@ -58,6 +59,7 @@ export function Header() {
                       <Link
                         key={child.href}
                         href={child.href}
+                        {...(isExternalHref(child.href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                         className="block rounded-lg px-3 py-2 text-md font-medium text-navy transition hover:bg-rose-tint hover:text-crimson"
                       >
                         {child.label}

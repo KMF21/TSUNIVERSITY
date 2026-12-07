@@ -6,6 +6,9 @@
 // A NavItem is either a direct link, or a group with a dropdown (desktop)
 // / expandable section (mobile). Kept flat at 6 top-level links + 2 groups
 // so the header doesn't get overcrowded as more sections get added.
+// Absolute (https://) hrefs are external and open in a new tab.
+import { JOURNALS_URL } from './site'
+
 export type NavItem =
   | { label: string; href: string }
   | { label: string; children: { label: string; href: string }[] }
@@ -36,6 +39,7 @@ export const NAV_LINKS: NavItem[] = [
     children: [
       { label: 'Academic Calendar', href: '/academic-calendar' },
       { label: 'Conferences', href: '/conferences' },
+      { label: 'TSU Journals', href: JOURNALS_URL },
       { label: 'Library', href: '/library' },
       { label: 'Portals', href: '/portals' },
       { label: 'TETFund', href: '/tetfund' },

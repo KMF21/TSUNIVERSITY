@@ -7,6 +7,7 @@ import { FacultyGrid } from '../../components/home/FacultyGrid'
 import { NewsPreview } from '../../components/home/NewsPreview'
 import { EventsPreview } from '../../components/home/EventsPreview'
 import { ConferencesPreview } from '../../components/home/ConferencesPreview'
+import { JournalsSection } from '../../components/home/JournalsSection'
 import { PortalsTeaser } from '../../components/home/PortalsTeaser'
 import { CtaBanner } from '../../components/home/CtaBanner'
 
@@ -22,6 +23,7 @@ export default async function HomePage() {
       <NewsPreview />
       <EventsPreview />
       <ConferencesPreview />
+      <JournalsSection />
       <PortalsTeaser />
       <CtaBanner />
     </>

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Container } from "../ui/Container";
+import { JOURNALS_URL } from "@/lib/site";
 
 export function Footer() {
   return (
@@ -73,6 +74,11 @@ export function Footer() {
             </li>
             <li>
               <Link href="/library">Library</Link>
+            </li>
+            <li>
+              <a href={JOURNALS_URL} target="_blank" rel="noopener noreferrer">
+                TSU Journals
+              </a>
             </li>
             <li>
               <Link href="/portals">Portals</Link>
